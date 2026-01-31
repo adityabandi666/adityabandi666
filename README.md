@@ -11,7 +11,7 @@
   <a href="https://www.linkedin.com/in/aditya-bandi03/">
     <img src="https://img.shields.io/badge/LinkedIn-Bandi%20Aditya-blue?style=flat-square&logo=linkedin">
   </a>
-  <a href="https://github.com/adityabandi666">
+  <a href="https://github.com/Bandi-Aditya">
     <img src="https://img.shields.io/badge/GitHub-adityabandi666-black?style=flat-square&logo=github">
   </a>
 </p>
